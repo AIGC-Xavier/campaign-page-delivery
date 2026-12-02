@@ -1,0 +1,4 @@
+interface:
+  display_name: "活动页设计与交付"
+  short_description: "按运营确认稿和后台模板设计活动页，核对各端文案、切图、配置与上线效果"
+  default_prompt: "用 $campaign-page-delivery 按运营确认稿和后台模板核对这次活动页的文案和切图。"
